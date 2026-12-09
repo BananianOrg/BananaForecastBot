@@ -1,0 +1,9 @@
+services:
+  banana-forecast-bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: banana-forecast-bot
+    env_file:
+      - .env
+    restart: unless-stopped
